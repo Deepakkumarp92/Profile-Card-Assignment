@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    background-color: #98e4fe;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 0 22px;
+}
+body,.profile-card,.follower{
+    display: flex;
+}
+.profile-card{
+    width: 550px;
+    background-color: #fff;
+    flex-wrap: wrap;
+    gap: 18px;
+    border-radius: 16px;
+    padding: 26px;
+    box-shadow: -12px -12px 24px rgba(0,0,0,0.2),
+    12px 12px 24px rgba(0,0,0,0.2);
+}
+.profile-image img{
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+.card-content{
+    flex: 1;
+}
+.card-content p{
+    margin: 10px 0; 
+    color: #555;
+}
+.follower{
+    min-width: 280px;
+    background-color: #efefef;
+    border-radius: 4px;
+}
+.follow{
+    padding: 10px; 
+}
+.btn button{
+    width: 100px;
+    height: 42px;
+    border: 2px solid #016beb;
+    border-radius: 4px;
+    font-weight: 600;
+    margin: 18px 5px 0 0;
+    transition: 0.5s;
+}
+.profile-image:hover img{
+    transform: scale(1.1);
+}
+.btn .chat, .btn .follow:hover{
+    background-color: transparent;
+    color: #016beb;
+}
+.btn .follow, .btn .chat:hover{
+    background-color: #016beb;
+    color: #fff;
+}
